@@ -1,0 +1,17 @@
+use_real_openai: true
+
+openai:
+  api_key: "AIzaSyDRC9vRXVghVjGAbzGdJQuMqDe_uCbtqv0"
+  base_url: "https://generativelanguage.googleapis.com"
+  model: "gemini-1.5-flash"
+  timeout_ms: 60000
+
+# JANGAN DIHAPUS, biarkan ada meskipun tidak dipakai
+simulator:
+  base_url: "http://localhost:4545"
+  timeout_ms: 10000
+
+runtime:
+  socket_path: "/tmp/vastar-connector-runtime.sock"
+  tenant_id: "gemini-java-connector"
+  workspace_id: "default"

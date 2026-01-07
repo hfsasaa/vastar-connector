@@ -1,0 +1,30 @@
+{
+  "name": "gemini-stream-sse-connector-ts",
+  "version": "1.0.0",
+  "description": "Gemini Stream SSE Connector using Vastar TypeScript SDK",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "gemini",
+    "sse",
+    "streaming",
+    "vastar",
+    "connector",
+    "flatbuffers"
+  ],
+  "author": "Muhammad Iqbal Pratama",
+  "license": "MIT",
+  "dependencies": {
+    "yaml": "^2.3.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.2",
+    "ts-node": "^10.9.2"
+  }
+}

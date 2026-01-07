@@ -1,0 +1,32 @@
+{
+  "name": "openai-stream-sse-connector-ts",
+  "version": "1.0.0",
+  "description": "OpenAI Stream SSE Connector using Vastar TypeScript SDK",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "start:simulator": "USE_SIMULATOR=true npm start",
+    "start:openai": "USE_SIMULATOR=false npm start",
+    "dev": "ts-node src/index.ts",
+    "clean": "rm -rf dist",
+    "loadtest:openai": "ts-node src/loadtest.ts 100"
+  },
+  "keywords": [
+    "openai",
+    "sse",
+    "streaming",
+    "vastar",
+    "connector"
+  ],
+  "author": "Vastar Team",
+  "license": "MIT",
+  "dependencies": {
+    "yaml": "^2.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.27",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.2"
+  }
+}
